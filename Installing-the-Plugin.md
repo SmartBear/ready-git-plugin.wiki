@@ -32,6 +32,6 @@ To install the plugin:
 
 5.  After installing the plugin, click **OK** in the Plugin Browser dialog to close it. You will return back to the Plugin Manager, where you will see the installed Ready! API Git plugin:
 
-  [The Ready! API Git Plugin in the Plugin Manager dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
+  ![The Ready! API Git Plugin in the Plugin Manager dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
 
 6. **Click Close**.
