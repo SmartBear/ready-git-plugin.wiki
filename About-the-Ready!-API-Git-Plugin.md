@@ -1,4 +1,4 @@
-Use the **Ready! API Git** plugin to share composite projects.
+Use the **Ready! API Git** plugin to to save and retrieve Ready! API composite projects from Git repositories.
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
