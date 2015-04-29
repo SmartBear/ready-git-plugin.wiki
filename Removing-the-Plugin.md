@@ -8,7 +8,7 @@ To remove the plugin:
 
 3. In the dialog, select the **Ready! API Git Plugin** and click **Uninstall Plugin**.
 
-  ![Uninstalling the plugin](/SmartBear/ready-jira-plugin/wiki/images/uninstalling-plugin.png)
+  ![Uninstalling the plugin](/SmartBear/ready-git-plugin/wiki/images/uninstalling-plugin.png)
 
    If the plugin was uninstalled successfully, you will see an appropriate message.
 
