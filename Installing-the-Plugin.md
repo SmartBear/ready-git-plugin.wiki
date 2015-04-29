@@ -1,1 +1,1 @@
-The Ready! API Git Plugin is installed by default. You do not need to install it manually.
+The Ready! API Git Plugin is included in the default Ready! API installation. You do not need to install it manually.
