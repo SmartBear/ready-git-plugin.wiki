@@ -1,6 +1,6 @@
 ##### Plugin Documentation
 
-[About the Plugin](About-the-Ready!-API-Git-Plugin)
+[About the Plugin](About-the-Git-Integration-Plugin)
 
 [Installing the Plugin](Installing-the-Plugin)
 
