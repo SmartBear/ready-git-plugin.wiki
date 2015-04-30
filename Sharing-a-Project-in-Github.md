@@ -35,5 +35,5 @@ If you click No, you can share your changes later by using the _Commit or Revert
 
  The Git plugin will create commit the changes and then will push them to the master branch of the repository.  
 
-If the repository was not empty, the plugin will suggest to merge the changes. Select **ours** to replace project files in the repository with your version.
+ If the repository was not empty, the plugin will suggest to merge the changes. Select **ours** to replace project files in the repository with your version.
 
