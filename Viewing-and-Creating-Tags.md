@@ -1,9 +1,10 @@
-When developing software you often use tags to specify version number. You can see what tags exist in your git repository, or create new ones in the following way:
+You use tags to categorize source files (for instance, to specify the version number). 
+To view existing or create new tags, follow these steps:
 
-* Right-click the project and select **View and Create Tags**  
-![View and Create Tags Option](/SmartBear/ready-git-plugin/wiki/images/view-and-create-tags-option.png)
+1. In Ready! API, right-click your project in the Navigator panel and select **View and Create Tags** from the context menu:
+ ![View and Create Tags Option](/SmartBear/ready-git-plugin/wiki/images/view-and-create-tags-option.png)
 
-* The **View and Create Tags** dialog will appear. In this dialog you can see all existing tags in the **Existing Tags** list.  
-To create a new tag, enter its name to the **New Tag Name** field and click **Create Tag**.
+2. The **View and Create Tags** dialog will appear. In this dialog, you can view all existing tags.  
 
-![View and Create Tags Dialog](/SmartBear/ready-git-plugin/wiki/images/view-and-create-tags-dialog.png)
+3. To create a new tag, enter its name in to the **New Tag Name** field and click **Create Tag**:
+ ![View and Create Tags Dialog](/SmartBear/ready-git-plugin/wiki/images/view-and-create-tags-dialog.png)
