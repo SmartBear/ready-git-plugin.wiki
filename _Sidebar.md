@@ -1,25 +1,27 @@
 ##### Plugin Documentation
 
-[About the Plugin](About-the-Git-Integration-Plugin)
+- [About the Plugin](About-the-Git-Integration-Plugin)
 
-[Installing the Plugin](Installing-the-Plugin)
+- [Installing the Plugin](Installing-the-Plugin)
 
-[Sharing a Project in Github](Sharing-a-Project-in-Github)
+- Using the Plugin
 
-[Cloning Projects From Github](Cloning-Projects-From-Github)
+  - [Adding Project to Git Repo](Adding-Project-to-Git-Repository)
 
-[Updating an Existing Project From Github](Updating-an-Existing-Project-From-Github)
+  - [Cloning Projects From Git Repo](Cloning-Project-From-Git-Repository)
 
-[Pushing Changes to Github](Pushing-Changes-to-Github)
+  - [Pulling Changes](Pulling-Changes-From-Git-Repository)
 
-[Discarding Changes](Discarding-Changes)
+  - [Pushing Changes](Pushing-Changes-to-Git-Repository)
 
-[Viewing Remote Changes](Viewing-Remote-Changes)
+  - [Discarding Changes](Discarding-Changes)
 
-[Viewing and Creating Tags](Viewing-and-Creating-Tags)
+  - [Viewing Remote Changes](Viewing-Remote-Changes)
 
-[Viewing Commit History](Viewing-Commit-History)
+  - [Viewing and Creating Tags](Viewing-and-Creating-Tags)
 
-[Troubleshooting](Troubleshooting)
+  - [Viewing Commit History](Viewing-Commit-History)
 
-[Removing the Plugin](Removing-the-Plugin)
+- [Troubleshooting](Troubleshooting)
+
+- [Removing the Plugin](Removing-the-Plugin)
