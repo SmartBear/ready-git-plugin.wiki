@@ -27,7 +27,7 @@ Use the **Git Integration** plugin to to save and retrieve Ready! API composite 
 
 * [Installing the Plugin](Installing-the-Plugin)
 * Using the Git Plugin
- * [Sharing a Project in Github](Sharing-a-Project-in-Github)
+ * [Sharing a Project in GitHub](Sharing-a-Project-in-Github)
  * [Cloning Projects From Github](Cloning-Projects-From-Github)
  * [Updating an Existing Project From Github](Updating-an-Existing-Project-From-Github)
  * [Pushing Changes to Github](Pushing-Changes-to-Github)
