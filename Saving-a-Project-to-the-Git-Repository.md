@@ -1,4 +1,4 @@
-To share a project in Git, follow these steps:
+To add your project and changes to a Git repository, follow these steps:
 
 1. Make sure that your project is a Ready! API **complex project**. The complex projects store tests as separate files instead of a single XML file. 
  To make your project composite, set the **Composite Project** property to `true`.
