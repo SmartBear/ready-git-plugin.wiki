@@ -1,8 +1,9 @@
-To view the history of commits to the master branch, right-click the project and select *Show History*
+To view the history of commits in the _master_ branch, do the following:
 
-![Show History](/SmartBear/ready-git-plugin/wiki/images/show-history-option.png)
+1. In Ready! API, right-click your project in the Navigator panel and select *Show History* from the context menu:
+ ![Show History](/SmartBear/ready-git-plugin/wiki/images/show-history-option.png)
 
-In the version History dialog you can see the commit history for the repository. You can see the full commit revision hash, date, user who created the commit and the commit message.  
-Select the commit to see the commit message in the Commit message area instead of the list.
+2. In the subsequent **Version History** dialog, you can examine the history of commits for the repository. For each commit, you can see the full commit revision hash, date, user who created the commit and the commit message. 
 
-![Show History](/SmartBear/ready-git-plugin/wiki/images/show-history-option.png)
+ To view a commit's message, simply select that commit in the list. You will see the message in the Commit Message box:
+ ![Viewing History](/SmartBear/ready-git-plugin/wiki/images/version-history-dialog.png)
