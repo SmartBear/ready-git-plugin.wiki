@@ -26,7 +26,7 @@ To install the plugin:
 
   Ready! API will copy the plugin to your computer and install it.
   
-  **Note:** copying and installing may take some time.
+  **Note:** Copying and installing may take some time.
 
    Ready! API will display a message informing you that the plugin has been installed successfully.
 
@@ -34,4 +34,4 @@ To install the plugin:
 
   ![The JIRA Integration Plugin in the Plugin Manager dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
 
-6. **Click Close**.
+6. Click **Close**.
