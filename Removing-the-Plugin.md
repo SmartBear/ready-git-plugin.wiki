@@ -1,6 +1,6 @@
-To remove the plugin:
-
 **Important:** When you uninstall the plugin, Ready! API removes the plugin file as well.
+
+To remove the plugin:
 
 1. In Ready! API, select **Plugin Manager** from the toolbar:
  
