@@ -1,24 +1,39 @@
-To share a project in Git, make sure that your project is a **complex project**.  Complex projects in Ready! API store tests as separate files instead of a single large XML. To make your project composite, set the **Composite Project** property to `true`.
+To share a project in Git, follow these steps:
 
-![Composite Project property](/SmartBear/ready-git-plugin/wiki/images/composite-project.png)
+1. Make sure that your project is a Ready! API **complex project**. The complex projects store tests as separate files instead of a single XML file. 
+ To make your project composite, set the **Composite Project** property to `true`.
 
-Now you need to add your project to the remote repository. Right click the project and select **Save and Share Project**.
+ ![Composite Project property](/SmartBear/ready-git-plugin/wiki/images/composite-project.png)
 
-![Save and Share Project](/SmartBear/ready-git-plugin/wiki/images/save-and-share-project-option.png)
+2. To add your project to the remote repository, right-click the project in Ready! API's Navigator panel and select **Save and Share Project** from the context menu:
 
-The **Share Project** dialog will appear. In this dialog you specify the the SSH or HTTPS URL and user credentials for the repository the project will be saved to.  
-Enter the URL of you repository, your user name and password. Click **OK**.  
-**Note:** We recommend to use a clear repository for a project.
+ ![Save and Share Project](/SmartBear/ready-git-plugin/wiki/images/save-and-share-project-option.png)
 
-![Share Project Dialog](/SmartBear/ready-git-plugin/wiki/images/share-project-dialog.png)
+3. The **Share Project** dialog will appear. 
+ In the dialog:
+ - Specify the SSH or HTTPS URL of the repository, to which the project will be saved.  
+ - Enter your username and password. 
+ - Click **OK**.  
 
-Git plugin will connect to Git repository and ask if you want to share changes using VCS. Click **Yes**.  
-If you click No, you can share your changes later by using the Commit or Revert Changes option.
+ **Note:** We recommend to use a clear repository for the project.
+ 
+ ![Share Project Dialog](/SmartBear/ready-git-plugin/wiki/images/share-project-dialog.png)
 
-The **Share Changes** dialog will appear. In this dialog, select what changes to commit and enter the commit message. Click **Commit**.
+4. The Git plugin will connect to the repository and ask if you want to share changes. Click **Yes**.  
+If you click No, you can share your changes later by using the _Commit or Revert Changes_ command.
 
-![Share Changes Dialog](/SmartBear/ready-git-plugin/wiki/images/share-changes-dialog.png)
+5. The **Share Changes** dialog will appear. In the dialog:
+ - Select the changes to commit.
+ - Enter the commit message. 
+ - Click **Commit**.
 
-The Authenticate dialog will appear. You repository URL will already be specified, so you only need to enter user credentials. These credentials will be used afterwards when you commit any changes.  
-Click **Authenticate**. Git plugin will create a commit and push it to the master branch of the repository.  
-If the repository was not empty, Git plugin will suggest to merge the commit. Select **outs** to replace push project files to the repository.
+ ![Share Changes Dialog](/SmartBear/ready-git-plugin/wiki/images/share-changes-dialog.png)
+
+ **Note:** if there are no changes in your project, the dialog will be empty.
+
+6. You will see the Authenticate dialog, where you need to verify the repository's URL and specify your username and password. The dialog will remember your credentials and will use them for later commits. Click **Authenticate**. 
+
+ The Git plugin will create commit the changes and then will push them to the master branch of the repository.  
+
+If the repository was not empty, the plugin will suggest to merge the changes. Select **ours** to replace project files in the repository with your version.
+
