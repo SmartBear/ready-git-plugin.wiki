@@ -1,10 +1,10 @@
 ##### Plugin Documentation
 
-- [About the Plugin](About-the-Git-Integration-Plugin)
+[About the Plugin](About-the-Git-Integration-Plugin)
 
-- [Installing the Plugin](Installing-the-Plugin)
+[Installing the Plugin](Installing-the-Plugin)
 
-- Using the Plugin
+**Using the Plugin**
 
   - [Adding Project to Git Repo](Adding-Project-to-Git-Repository)
 
@@ -22,6 +22,6 @@
 
   - [Viewing Commit History](Viewing-Commit-History)
 
-- [Troubleshooting](Troubleshooting)
+[Troubleshooting](Troubleshooting)
 
-- [Removing the Plugin](Removing-the-Plugin)
+[Removing the Plugin](Removing-the-Plugin)
