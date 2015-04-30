@@ -6,7 +6,7 @@ To remove the plugin:
 
 2. The **Plugin Manager** dialog will appear. It lists all the installed Ready! API plugins (see the image below).
 
-3. In the dialog, select the **Ready! API Git Plugin** and click **Uninstall Plugin**.
+3. In the dialog, select the **Git Integration Plugin** and click **Uninstall Plugin**.
 
   ![Uninstalling the plugin](/SmartBear/ready-git-plugin/wiki/images/uninstalling-plugin.png)
 

@@ -1,4 +1,4 @@
-Below are typical causes that prevent you from using Ready! API Git Plugin:
+Below are typical causes that prevent you from using the Git Integration plugin:
 
 * You misspelled the Git repository URL, user name or password.
 

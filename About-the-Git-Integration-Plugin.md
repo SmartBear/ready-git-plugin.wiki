@@ -1,4 +1,4 @@
-Use the **Ready! API Git** plugin to to save and retrieve Ready! API composite projects from Git repositories.
+Use the **Git Integration** plugin to to save and retrieve Ready! API composite projects from Git repositories.
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
@@ -26,7 +26,6 @@ Use the **Ready! API Git** plugin to to save and retrieve Ready! API composite p
 #### Working With the Plugin
 
 * [Installing the Plugin](Installing-the-Plugin)
-* [Configuring Plugin Settings](Configuring-Plugin-Settings)
 * Using Git Plugin
  * [Sharing a Project in Github](Sharing-a-Project-in-Github)
  * [Cloning Projects From Github](Cloning-Projects-From-Github)
