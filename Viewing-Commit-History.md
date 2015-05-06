@@ -1,6 +1,6 @@
 To view the history of commits in the _master_ branch, do the following:
 
-1. In Ready! API, right-click your project in the Navigator panel and select *Show History* from the context menu:
+1. In Ready! API, right-click your project in the Navigator panel and select *Show History* from the context menu:  
  ![Show History](/SmartBear/ready-git-plugin/wiki/images/show-history-option.png)
 
 2. In the subsequent **Version History** dialog, you can examine the history of commits for the repository. For each commit, you can see the full commit revision hash, date, user who created the commit and the commit message. 

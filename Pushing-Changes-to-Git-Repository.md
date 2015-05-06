@@ -10,7 +10,6 @@ After you made changes to your test project, you need to push them to a Git repo
   
   ![Share Changes Dialog](/SmartBear/ready-git-plugin/wiki/images/share-changes-dialog.png)
 
-  The changes will be automatically commited to the repository.
+  The changes will be commited to the repository.
 
 If these are any merge issues, the Git plugin will ask whether you want to preserve local (_ours_) or remote (_theirs_) changes during the merge.
-

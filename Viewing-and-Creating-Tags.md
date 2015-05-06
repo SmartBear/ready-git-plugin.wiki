@@ -6,5 +6,5 @@ To view existing or create new tags, follow these steps:
 
 2. The **View and Create Tags** dialog will appear. In this dialog, you can view all existing tags.  
 
-3. To create a new tag, enter its name in to the **New Tag Name** field and click **Create Tag**:
+3. To create a new tag, enter its name in to the **New Tag Name** field and click **Create Tag**:  
  ![View and Create Tags Dialog](/SmartBear/ready-git-plugin/wiki/images/view-and-create-tags-dialog.png)

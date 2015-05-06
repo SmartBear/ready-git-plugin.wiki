@@ -1,6 +1,6 @@
 To add your project and changes to a Git repository, follow these steps:
 
-1. Make sure that your project is a Ready! API **complex project**. The complex projects store tests as separate files instead of a single XML file. 
+1. Make sure that your project is a Ready! API **composite project**. Composite projects store tests as separate files instead of a single XML file. 
  To make your project composite, set the **Composite Project** property to `true`.
 
  ![Composite Project property](/SmartBear/ready-git-plugin/wiki/images/composite-project.png)
