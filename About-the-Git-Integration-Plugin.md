@@ -2,7 +2,7 @@ Use the **Git Integration** plugin to to save and retrieve Ready! API composite 
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
-* Plugin version: 1.0
+* Plugin version: 1.1.0
 * GitHub repository:  <https://github.com/SmartBear/ready-git-plugin>
 
 
