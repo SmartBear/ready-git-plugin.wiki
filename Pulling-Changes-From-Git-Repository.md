@@ -8,4 +8,4 @@ If your test project was updated, you need to pull the change from the Git repos
  Click **OK**.  
 
 The Git plugin will pull the changes from the _master_ branch and resolve merge conflicts by using the selected merge strategy.
-**Note:** If conflicts that cannot be resolved automatically happen during a recursive merge, the Git plugin will warn you about them. If you choose to continue automatic merging, the **affected file will no longer be valid** and Ready! API will ignore it. This may cause your project to become invalid. Use external merging tools to resolve the conflicts, or cancel the pull and select a different strategy.
+**Note:** If conflicts that cannot be resolved automatically happen during a recursive merge, the Git plugin will warn you about them. If you choose to continue automatic merging, the **affected file will no longer be valid** and ReadyAPI will ignore it. This may cause your project to become invalid. Use external merging tools to resolve the conflicts, or cancel the pull and select a different strategy.
