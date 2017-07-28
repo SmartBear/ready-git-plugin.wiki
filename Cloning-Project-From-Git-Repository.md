@@ -1,6 +1,6 @@
-Once a project is published in a Git repository, other users can clone it to their workspaces in Ready! API. To do this:
+Once a project is published in a Git repository, other users can clone it to their workspaces in ReadyAPI. To do this:
 
-1. In Ready! API, select **File | Import Project From VCS** from the main menu:
+1. In ReadyAPI, select **File > Import Project From VCS** from the main menu:
 
  ![Import Project](/SmartBear/ready-git-plugin/wiki/images/import-project-from-vsc-option.png)
 

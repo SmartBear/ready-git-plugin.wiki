@@ -1,36 +1,31 @@
 To install the plugin:
 
-1. Launch Ready! API.
+1. Launch ReadyAPI.
 
-2. Click **Plugin Manager** on the toolbar:
+2. Click **Plugins** on the toolbar:
 
   ![Plugin Manager Toolbar Item](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-toolbar-item.png)
 
-3. This will invoke the Plugin Manager dialog box. Click **Browse Plugin Repository** in it:
- 
-  ![Plugin Manager Dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog.png)
+3. This will invoke the **Plugin Manager** dialog. The **Available** tab lists plugins you can install.
 
-4. The **Plugin Browser** dialog will appear. It lists available plugins (see the image below).
-
-  In the dialog:
   * Find the **Git Integration Plugin**, and 
   * Click **Install/Upgrade Plugin**:
 
-    ![Plugin Browser Dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-browser-dialog.png)
+    ![Plugin Browser Dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog.png)
 
-  Ready! API will ask your confirmation for downloading and installing the plugin:
+  ReadyAPI will ask your confirmation for downloading and installing the plugin:
 
   ![Message - Plugin Installed](/SmartBear/ready-git-plugin/wiki/images/install-plugin-confirmation-message.png)
 
   Click **Yes**. 
 
-  Ready! API will copy the plugin to your computer and install it.
+  ReadyAPI will copy the plugin to your computer and install it.
   
   **Note:** Copying and installing may take some time.
 
-   Ready! API will display a message informing you that the plugin has been installed successfully.
+   ReadyAPI will display a message informing you that the plugin has been installed successfully.
 
-5.  After installing the plugin, click **OK** in the Plugin Browser dialog to close it. You will return back to the Plugin Manager, where you will see the installed JIRA Integration plugin:
+5. After installing the plugin, you will return back to the Plugin Manager, where you will see the installed JIRA Integration plugin:
 
   ![The JIRA Integration Plugin in the Plugin Manager dialog](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
 

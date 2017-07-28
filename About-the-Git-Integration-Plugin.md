@@ -10,12 +10,12 @@ Use the **Git Integration** plugin to to save and retrieve Ready! API composite 
 
 <table>
 <tr>
-<td><nobr>Ready! API versions:</nobr></td>
+<td><nobr>ReadyAPI versions:</nobr></td>
 <td>1.2.2 and later</td>
 </tr>
 <tr>
 <td>Pro license:</td>
-<td>The plugin requires a SoapUI NG Pro license.<br/>If you do not have a license, you can <a href="http://smartbear.com/product/ready-api/soapui-ng/free-trial/">request a SoapUI NG Pro trial</a> at the SmartBear website or from the License Manager under the Help menu.</td>
+<td>The plugin requires a SoapUI Pro license.<br/>If you do not have a license, you can <a href="http://smartbear.com/product/ready-api/soapui-ng/free-trial/">request a SoapUI Pro trial</a> at the SmartBear website or from the License Manager under the Help menu.</td>
 </tr>
 <tr>
 <td>Permissions:</td>

@@ -1,6 +1,6 @@
 To remove the plugin:
 
-1. In Ready! API, select **Plugin Manager** from the toolbar:
+1. In ReadyAPI, select **Plugin Manager** from the toolbar:
  
   ![The Plugin Manager toolbar item](/SmartBear/ready-git-plugin/wiki/images/plugin-manager-toolbar-item.png)
 
@@ -14,4 +14,4 @@ To remove the plugin:
 
 4. Close the **Plugin Manager** dialog.
 
-5. Restart Ready! API in order for changes to take effect.
+5. Restart ReadyAPI in order for changes to take effect.

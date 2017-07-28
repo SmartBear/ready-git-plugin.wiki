@@ -1,6 +1,6 @@
 If your test project was updated, you need to pull the change from the Git repository to your computer. To do this:
 
-1. In Ready! API, right-click the project in the Navigator panel and select **Update From Repo** from the context menu:
+1. In ReadyAPI, right-click the project in the Navigator panel and select **Update From Repo** from the context menu:
 
  ![Update From Repo Option](/SmartBear/ready-git-plugin/wiki/images/update-from-repo-option.png)
 

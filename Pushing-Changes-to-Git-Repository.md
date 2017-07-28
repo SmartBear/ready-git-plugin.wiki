@@ -1,6 +1,6 @@
 After you made changes to your test project, you need to push them to a Git repository. To do this:
 
-1. In Ready! API, right-click the project in the Navigator panel and select **Commit or Revert Changes** from the context menu:
+1. In ReadyAPI, right-click the project in the Navigator panel and select **Commit or Revert Changes** from the context menu:
  ![Commit or Revert Changes Option](/SmartBear/ready-git-plugin/wiki/images/commit-or-revert-changes-option.png)
 
 2. The **Share Changes** dialog will appear. In the dialog:
