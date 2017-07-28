@@ -2,7 +2,7 @@ Use the **Git Integration** plugin to to save and retrieve Ready! API composite 
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
-* Plugin version: 1.0
+* Plugin version: 1.1.0
 * GitHub repository:  <https://github.com/SmartBear/ready-git-plugin>
 
 
@@ -39,8 +39,6 @@ Use the **Git Integration** plugin to to save and retrieve Ready! API composite 
 * [Removing the Plugin](Removing-the-Plugin)
 
 #### Technical Support
-SmartBear does not provide technical support for the plugin.
-
-If you have issues using the plugin, check out the [Troubleshooting](Troubleshooting) topic, or try searching the [SmartBear Community](http://community.smartbear.com/) for solution.
+If you have issues using the plugin, check out the [Troubleshooting](Troubleshooting) topic, or try searching the [SmartBear Community](http://community.smartbear.com/) for a solution. If that does not help, contact the [SmartBear Support Team](http://support.smartbear.com/message/?prod=ReadyAPI).
 
 You can also change the sources from the GitHub repository and recompile the plugin yourself.
