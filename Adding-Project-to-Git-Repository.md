@@ -6,7 +6,7 @@ To add your project and changes to a Git repository, follow these steps:
  ![Composite Project property](/SmartBear/ready-git-plugin/wiki/images/composite-project.png)
 
 2. (Optional) Before adding your project, we recommend that you enable the following ReadyAPI settings and save the project. This will make your project file more friendly to the "auto-merge" feature of Git:
-* _Pretty print project files_ in the **Preferences > WSDL** dialog box, and 
+* _Pretty print project files_ in the **Preferences > WSDL** dialog box, and
 * _Normalize line-break_ in the **Preferences > UI** dialog box.
 
 3. To add your project to the remote repository, right-click the project in ReadyAPI's Navigator panel and select **Save and Share Project** from the context menu:
