@@ -1,4 +1,4 @@
-To view the history of commits in the _master_ branch, do the following:
+To view the history of commits in the [current branch](Switching-Branches), do the following:
 
 1. In ReadyAPI, right-click your project in the Navigator panel and select *Show History* from the context menu:  
  ![Show History](/SmartBear/ready-git-plugin/wiki/images/show-history-option.png)

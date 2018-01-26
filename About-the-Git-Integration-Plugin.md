@@ -2,7 +2,7 @@ Use the **Git Integration** plugin to to save and retrieve ReadyAPI composite pr
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
-* Plugin version: 1.1.0
+* Plugin version: 1.2.0
 * GitHub repository:  <https://github.com/SmartBear/ready-git-plugin>
 
 
@@ -11,7 +11,7 @@ Use the **Git Integration** plugin to to save and retrieve ReadyAPI composite pr
 <table>
 <tr>
 <td><nobr>ReadyAPI versions:</nobr></td>
-<td>1.2.2 and later</td>
+<td>2.3 and later</td>
 </tr>
 <tr>
 <td>Pro license:</td>
@@ -35,6 +35,7 @@ Use the **Git Integration** plugin to to save and retrieve ReadyAPI composite pr
  * [Viewing Remote Changes](Viewing-Remote-Changes)
  * [Viewing and Creating Tags](Viewing-and-Creating-Tags)
  * [Viewing Commit History](Viewing-Commit-History)
+ * [Switching Between Branches](Switching-Branches)
 * [Troubleshooting](Troubleshooting)
 * [Removing the Plugin](Removing-the-Plugin)
 

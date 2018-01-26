@@ -18,4 +18,5 @@ If there are some merge issues, the Git plugin will ask whether you want to pres
 **Tip:** Before committing and pushing your changes, we would recommend that you enable the following ReadyAPI settings and save your project:
 * _Pretty print project files_ in the **Preferences > WSDL** dialog box, and 
 * _Normalize line-break_ in the **Preferences > UI** dialog box.
+
 These settings will make your project file more friendly to the "auto-merge" feature of Git.

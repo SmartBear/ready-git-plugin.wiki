@@ -21,6 +21,8 @@
   - [Viewing and Creating Tags](Viewing-and-Creating-Tags)
 
   - [Viewing Commit History](Viewing-Commit-History)
+  
+  - [Switching Between Branches](Switching-Branches)
 
 [Troubleshooting](Troubleshooting)
 

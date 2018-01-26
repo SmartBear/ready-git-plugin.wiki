@@ -31,7 +31,7 @@ If you click No, you can share your changes later by using the _Commit or Revert
  - Enter the commit message. 
  - Click **Commit**.
 
- ![Share Changes Dialog](/SmartBear/ready-git-plugin/wiki/images/share-changes-dialog.png)
+ ![Share Changes Dialog](/SmartBear/ready-git-plugin/wiki/images/first-share-changes-dialog.png)
 
  **Note:** if there are no changes in your project, the dialog will be empty.
 
