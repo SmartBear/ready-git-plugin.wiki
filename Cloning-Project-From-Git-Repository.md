@@ -9,4 +9,4 @@ Once a project is published in a Git repository, other users can clone it to the
  * Specify the Git repository containing the project. You will need to provide the connection protocol (SSH or HTTPS), the repository URL and your user credentials.
  * Click **OK**. 
 
-The Git plugin will clone the repository to your hard drive and open the project. 
+The Git plugin will clone the repository from the default branch to your hard drive and open the project. 
