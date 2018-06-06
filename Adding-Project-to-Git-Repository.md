@@ -15,9 +15,10 @@ To add your project and changes to a Git repository, follow these steps:
 
 4. The **Share Project** dialog will appear. 
  In the dialog:
- - Specify the SSH or HTTPS URL of the repository, to which the project will be saved.  
- - Enter your username and password. 
- - Click **OK**.  
+	- Specify the SSH or HTTPS protocol of the repository, to which the project will be saved.  
+    	- If you use the **HTTPS** protocol, specify the username and password to access the repository.
+		- If you use the **SSH** protocol, specify the path to your private key and the passphrase you use when generating it.
+ - Click **OK**. 
 
  **Note:** We recommend to use a clear repository for the project.
  
