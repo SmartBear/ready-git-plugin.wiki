@@ -13,7 +13,7 @@ To add your project and changes to a Git repository, follow these steps:
 
  ![Save and Share Project](/SmartBear/ready-git-plugin/wiki/images/save-and-share-project-option.png)
 
-4. The **Share Project** dialog will appear. 
+4. The **Share Project** dialog will appear:
 
  ![Share Project Dialog](/SmartBear/ready-git-plugin/wiki/images/share-project-dialog.png)
  
